@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paizov Bayastan - Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Header -->
+    <header>
+        <div class="logo">Paizov Bayastan</div>
+
+        <button id="hamburger"
+                aria-expanded="false"
+                aria-controls="menu"
+                aria-label="Открыть меню"
+                class="hamburger">
+            <span class="hamburger-bars">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </span>
+        </button>
+
+        <nav id="menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About me</a></li>
+                <li><a href="#works">Works</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button class="theme-switcher" id="themeSwitcher">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>
+                        Full-Stack<br>
+                        <span class="highlight">DEVELOPER</span>
+                    </h1>
+                    <div class="hero-buttons">
+                        <a href="#works" class="btn btn-primary">Portfolio</a>
+                        <a href="#contact" class="btn btn-secondary">Contact me</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="image/my_photo.jpg" alt="Bayastan Paizov">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About <span class="highlight">me</span></h2>
+                    <p>
+                        I am a Full-Stack developer with a passion for modern, clean and user-friendly interfaces.
+                        I love designing experiences that are simple yet powerful. My mission is to turn your ideas
+                        into digital reality.
+                    </p>
+                    <a href="#contact" class="btn btn-primary">Hire me</a>
+                </div>
+                <div class="about-image">
+                    <img src="image/about_me.jpg" alt="About me">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" class="works">
+        <div class="container">
+            <h2>My recent <span class="highlight">works</span></h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+            </div>
+            <div class="works-gallery">
+                <a href="https://culevisto.github.io/dnaSCA24-A/" target="_blank" class="work-item">
+                    <img src="image/dna_model.png" alt="Visual Project">
+                    <div class="work-overlay">
+                        <h3>Visual Works</h3>
+                        <p>Click to view on GitHub Pages</p>
+                    </div>
+                </a>    
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h2>Got a project in<br><span class="highlight">mind?</span></h2>
+                </div>
+                <div class="contact-form">
+                    <div class="success-message" id="successMessage">
+                        ✅ Ваше сообщение успешно отправлено! Мы свяжемся с вами в ближайшее время.
+                    </div>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nameInput" placeholder="Your name">
+                            <div class="error-message">Пожалуйста, введите ваше имя</div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="emailInput" placeholder="Your email">
+                            <div class="error-message">Пожалуйста, введите корректный email</div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="messageInput" placeholder="Your message"></textarea>
+                            <div class="error-message">Пожалуйста, введите сообщение</div>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            Send Message
+                            <span>✈️</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.instagram.com/p._bayast?igsh=bWQ1dTlmYnBqeXk1&utm_source=qr" target="_blank" class="social-link instagram">
+                    Instagram
+                </a>
+                <a href="https://t.me/your_deslyyyy" target="_blank" class="social-link telegram">
+                    Telegram
+                </a>
+                <button id="phoneBtn" class="social-link phone" title="Нажмите, чтобы скопировать номер">
+                    +996 227 282 918
+                </button>
+                <a href="mailto:baiyastan.paizov@alatoo.edu.kg" class="social-link email">
+                    Email
+                </a>
+            </div>          
+            <p>© 2025 Paizov Bayastan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" title="Go to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

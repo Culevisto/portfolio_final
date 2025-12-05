@@ -402,13 +402,13 @@ nav ul li a:hover {
     text-decoration: none;
     color: var(--text-primary);
     max-width: 100%;
+    width: 300px;  /* Задайте фиксированную ширину для всех проектов */
 }
 
 .work-item img {
-    width: 100%;
-    max-width: 350px;
-    height: 220px;
-    object-fit: cover;
+    width: 100%;  /* Заставим изображение растягиваться на всю ширину контейнера */
+    height: 200px;  /* Установим фиксированную высоту для всех изображений */
+    object-fit: cover;  /* Сохраним пропорции и заполним контейнер */
     display: block;
     border-radius: 10px;
 }
@@ -417,6 +417,7 @@ nav ul li a:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 30px rgba(0, 224, 198, 0.3);
 }
+
 
 .work-overlay {
     position: absolute;
